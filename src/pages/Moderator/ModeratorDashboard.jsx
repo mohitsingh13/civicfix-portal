@@ -58,6 +58,7 @@ const ModeratorDashboard = () => {
 
         {/* Table */}
         <div className="bg-white rounded-4xl shadow-xl shadow-blue-900/5 border border-slate-200 overflow-hidden">
+        <div className="w-full overflow-x-auto rounded-xl border border-slate-200">
           <table className="w-full text-left">
             <thead className="bg-slate-50 border-b border-slate-200">
               <tr>
@@ -98,6 +99,7 @@ const ModeratorDashboard = () => {
               ))}
             </tbody>
           </table>
+          </div>
         </div>
       </div>
 
