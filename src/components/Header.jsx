@@ -11,7 +11,7 @@ const Header = () => {
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         
         {/* 1. BRANDING SECTION */}
-        <Link to="/" className="flex items-center gap-3 group">
+        <Link to="/" className="flex items-center gap-3 group ">
           <div className="bg-[#1e3a8a] p-2.5 rounded-xl group-hover:bg-blue-700 transition-colors shadow-lg shadow-blue-900/10">
             <Landmark className="text-white" size={24} />
           </div>
@@ -23,13 +23,17 @@ const Header = () => {
         </Link>
 
         {/* 2. NAVIGATION & ROLE SWITCHER */}
-        <div className="flex items-center gap-8">
+        <div className="flex items-center gap-8 ">
           <Link
-            to="/project-info"
-            className="hidden md:block px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-full hover:bg-blue-700 transition-all shadow-md hover:shadow-lg"
-          >
-            Project Info & Demo
-          </Link>
+  to="/project-info"
+  className="px-3 py-2 md:px-4 md:py-2 ml-2 bg-blue-600 text-white rounded-full flex items-center gap-2 shadow-md"
+>
+  <span className="text-[11px] sm:text-sm font-semibold">
+    {/* Show 'Info' on mobile, full text on desktop */}
+    <span className="sm:hidden">Info</span>
+    <span className="hidden sm:inline">Project Info & Demo</span>
+  </span>
+</Link>
 
           {/* THE ROLE SWITCHER (Click-based for Mobile & Desktop) */}
           <div className="relative">
